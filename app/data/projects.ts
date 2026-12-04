@@ -7,7 +7,7 @@ export const projectGroups: IProjectGroup[] = [
     suit: '♥',
     projects: [
       { name: 'Friendship Census', url: 'https://friendship-census.jude-rose.com' },
-      { name: 'Blog', url: 'https://jude-rose.com/blogs' },
+      { name: 'The diary', url: 'https://blog.jok3r.win', description: 'Notes, builds and write-ups from under the big top.' },
       // gurliepurlie.shop is still in development: link it again once it launches
       { name: 'Gurlie Purlie', description: 'An online shop, opening soon.' },
     ],

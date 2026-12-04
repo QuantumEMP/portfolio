@@ -80,6 +80,8 @@ export default defineNuxtConfig({
     contactTo: 'software@jok3r.win',
     // jok3r.win must be a verified domain in Resend for this sender to deliver
     contactFrom: 'Joker <software@jok3r.win>',
+    // The diary's RSS feed, read by /api/blog-posts for the homepage (NUXT_BLOG_FEED_URL)
+    blogFeedUrl: 'https://blog.jok3r.win/feed.xml',
   },
 
   // Ship these with the app so SSR can render them (the scanner misses icons passed via props/data)

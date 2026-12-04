@@ -7,6 +7,7 @@
     <!-- <Alter /> -->
     <Skills />
     <Projects />
+    <BlogPosts />
     <ContactUs />
   </div>
 </template>
