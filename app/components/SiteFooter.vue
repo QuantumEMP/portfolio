@@ -10,6 +10,7 @@ const { open: cookieChoiceOpen } = useConsent()
     <div class="ft-bunting" aria-hidden="true" />
     <div class="wrap ft-row">
       <p class="ft-line">"You see, I hold the winning card!"</p>
+      <a href="https://blog.jok3r.win" target="_blank" rel="noopener" class="ft-diary">Read the diary</a>
       <div class="ft-socials">
         <a
           v-for="social in contact.socials"
@@ -65,6 +66,12 @@ const { open: cookieChoiceOpen } = useConsent()
   font-family: var(--font-serif);
   font-style: italic;
   font-size: 1.375rem;
+}
+.ft-diary {
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
 }
 .ft-socials { display: flex; gap: 0.75rem; }
 .ft-social {

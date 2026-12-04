@@ -7,6 +7,7 @@ const cards: { suit: Suit | '★', label: string, to: string }[] = [
   // { suit: '♥', label: 'Troupe', to: '/#system' },
   { suit: '♣', label: 'Juggler', to: '/#skills' },
   { suit: '♠', label: 'Sideshow', to: '/#work' },
+  { suit: '♥', label: 'Diary', to: '/#diary' },
   { suit: '★', label: 'Tickets', to: '/#contact' },
 ]
 

@@ -10,5 +10,5 @@ export interface ITent {
 
 export const tents: ITent[] = [
   { name: 'The workshop', host: 'tools.jok3r.win', blurb: 'Handy little tools, free to borrow.' },
-  { name: 'The diary', host: 'blog.jok3r.win', blurb: 'Notes from behind the curtain.', soon: true },
+  { name: 'The diary', host: 'blog.jok3r.win', blurb: 'Notes from behind the curtain.' },
 ]
